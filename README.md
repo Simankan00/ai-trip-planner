@@ -33,5 +33,5 @@ If you want to run this project on your own machine, follow these steps:
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/ai-trip-planner.git](https://github.com/YOUR_USERNAME/ai-trip-planner.git)
+git clone [https://github.com/Simankan00/ai-trip-planner.git](https://github.com/Simankan00/ai-trip-planner.git)
 cd ai-trip-planner
